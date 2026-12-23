@@ -2,12 +2,12 @@ import * as React from "react"
 import { Scrollchor } from 'react-scrollchor';
 import { Fade } from "react-awesome-reveal"
 import { yourData } from "../yourdata"
-import Sketch from "./iFrameSketch"
+import Sketch from "./MistRainSketch"
 
 const Header = () => (
   <>
     <header className="section header" id="home">
-      <Sketch />
+      <Sketch className="header-sketch" style={{ height: "100%" }} />
       <div className="container">
         <div className="header-wrapper">
           <Fade>
